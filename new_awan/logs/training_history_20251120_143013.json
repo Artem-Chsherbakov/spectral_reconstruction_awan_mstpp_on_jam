@@ -1,0 +1,69 @@
+{
+  "training_start": "2025-11-20T14:30:13.805099",
+  "args": {
+    "train_path": "train_list.txt",
+    "val_path": "valid_list.txt",
+    "test_path": "test_list.txt",
+    "catalog_path": "C:/Users/artem.chsherbakov/Documents/applejam/Catalogs/",
+    "cut_out": false,
+    "waves": "fx10_wavelengths_204.npy",
+    "css": "css_fx10_204.npy",
+    "epochs": 200,
+    "bs": 32,
+    "lr": 0.0003,
+    "patch": 192,
+    "render": false,
+    "center_crop": false,
+    "channels": 200,
+    "blocks": 8,
+    "no_psnl": true,
+    "tau": 10.0,
+    "workers": 16,
+    "val_frac": 0.05,
+    "out": "awan_dirty_random_crop_192p_200ch_8b_nopsnl"
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train": {
+        "loss": 0.3797625630147158,
+        "mrae": 0.3797625630147158
+      },
+      "val": {
+        "rmse": 0.09594154598360712,
+        "mrae": 0.24804399640045383
+      },
+      "timestamp": "2025-11-20T14:39:01.359614",
+      "train_time": 268.4792540073395,
+      "eval_time": 259.0752601623535
+    },
+    {
+      "epoch": 2,
+      "train": {
+        "loss": 0.2262298478751969,
+        "mrae": 0.2262298478751969
+      },
+      "val": {
+        "rmse": 0.08158238770609552,
+        "mrae": 0.18204010007056323
+      },
+      "timestamp": "2025-11-20T14:46:43.604019",
+      "train_time": 217.15738010406494,
+      "eval_time": 244.63033485412598
+    },
+    {
+      "epoch": 3,
+      "train": {
+        "loss": 0.18831656999468985,
+        "mrae": 0.18831656999468985
+      },
+      "val": {
+        "rmse": 0.06380306096239523,
+        "mrae": 0.14714097478850321
+      },
+      "timestamp": "2025-11-20T14:53:47.870476",
+      "train_time": 198.09412217140198,
+      "eval_time": 225.91607761383057
+    }
+  ]
+}

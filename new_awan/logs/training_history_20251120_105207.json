@@ -1,0 +1,335 @@
+{
+  "training_start": "2025-11-20T10:52:07.168479",
+  "args": {
+    "train_path": "train_list.txt",
+    "val_path": "valid_list.txt",
+    "test_path": "test_list.txt",
+    "catalog_path": "C:/Users/artem.chsherbakov/Documents/applejam/Catalogs/",
+    "cut_out": false,
+    "waves": "fx10_wavelengths_204.npy",
+    "css": "css_fx10_204.npy",
+    "epochs": 200,
+    "bs": 32,
+    "lr": 0.001,
+    "patch": 192,
+    "render": false,
+    "center_crop": false,
+    "channels": 200,
+    "blocks": 8,
+    "no_psnl": true,
+    "tau": 10.0,
+    "workers": 16,
+    "val_frac": 0.05,
+    "out": "awan_dirty_random_crop_192p_200ch_8b_nopsnl"
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train": {
+        "loss": NaN,
+        "mrae": NaN
+      },
+      "val": {
+        "rmse": 482419.10923295456,
+        "mrae": 1040173.5491477273
+      },
+      "timestamp": "2025-11-20T11:00:56.814725",
+      "train_time": 275.88477396965027,
+      "eval_time": 253.76068234443665
+    },
+    {
+      "epoch": 2,
+      "train": {
+        "loss": NaN,
+        "mrae": NaN
+      },
+      "val": {
+        "rmse": 482419.10923295456,
+        "mrae": 1040173.5491477273
+      },
+      "timestamp": "2025-11-20T11:08:06.846284",
+      "train_time": 195.5818386077881,
+      "eval_time": 234.01936316490173
+    },
+    {
+      "epoch": 3,
+      "train": {
+        "loss": NaN,
+        "mrae": NaN
+      },
+      "val": {
+        "rmse": 482419.10923295456,
+        "mrae": 1040173.5491477273
+      },
+      "timestamp": "2025-11-20T11:15:26.294579",
+      "train_time": 195.12558794021606,
+      "eval_time": 244.31972527503967
+    },
+    {
+      "epoch": 4,
+      "train": {
+        "loss": NaN,
+        "mrae": NaN
+      },
+      "val": {
+        "rmse": 482419.10923295456,
+        "mrae": 1040173.5491477273
+      },
+      "timestamp": "2025-11-20T11:22:56.528496",
+      "train_time": 204.92398858070374,
+      "eval_time": 245.30992913246155
+    },
+    {
+      "epoch": 5,
+      "train": {
+        "loss": NaN,
+        "mrae": NaN
+      },
+      "val": {
+        "rmse": 482419.10923295456,
+        "mrae": 1040173.5491477273
+      },
+      "timestamp": "2025-11-20T11:29:45.434585",
+      "train_time": 196.37937378883362,
+      "eval_time": 212.52438044548035
+    },
+    {
+      "epoch": 6,
+      "train": {
+        "loss": NaN,
+        "mrae": NaN
+      },
+      "val": {
+        "rmse": 482419.10923295456,
+        "mrae": 1040173.5491477273
+      },
+      "timestamp": "2025-11-20T11:37:08.102340",
+      "train_time": 195.91227269172668,
+      "eval_time": 246.75311303138733
+    },
+    {
+      "epoch": 7,
+      "train": {
+        "loss": NaN,
+        "mrae": NaN
+      },
+      "val": {
+        "rmse": 482419.10923295456,
+        "mrae": 1040173.5491477273
+      },
+      "timestamp": "2025-11-20T11:44:23.430386",
+      "train_time": 195.7637116909027,
+      "eval_time": 239.56269693374634
+    },
+    {
+      "epoch": 8,
+      "train": {
+        "loss": NaN,
+        "mrae": NaN
+      },
+      "val": {
+        "rmse": 482419.10923295456,
+        "mrae": 1040173.5491477273
+      },
+      "timestamp": "2025-11-20T11:51:37.603886",
+      "train_time": 196.39813208580017,
+      "eval_time": 237.7724609375
+    },
+    {
+      "epoch": 9,
+      "train": {
+        "loss": NaN,
+        "mrae": NaN
+      },
+      "val": {
+        "rmse": 482419.10923295456,
+        "mrae": 1040173.5491477273
+      },
+      "timestamp": "2025-11-20T11:58:53.039537",
+      "train_time": 194.89565134048462,
+      "eval_time": 240.53871059417725
+    },
+    {
+      "epoch": 10,
+      "train": {
+        "loss": NaN,
+        "mrae": NaN
+      },
+      "val": {
+        "rmse": 482419.10923295456,
+        "mrae": 1040173.5491477273
+      },
+      "timestamp": "2025-11-20T12:05:52.447660",
+      "train_time": 192.43522548675537,
+      "eval_time": 226.97154092788696
+    },
+    {
+      "epoch": 11,
+      "train": {
+        "loss": NaN,
+        "mrae": NaN
+      },
+      "val": {
+        "rmse": 482419.10923295456,
+        "mrae": 1040173.5491477273
+      },
+      "timestamp": "2025-11-20T12:13:08.858760",
+      "train_time": 196.55225801467896,
+      "eval_time": 239.85437178611755
+    },
+    {
+      "epoch": 12,
+      "train": {
+        "loss": NaN,
+        "mrae": NaN
+      },
+      "val": {
+        "rmse": 482419.10923295456,
+        "mrae": 1040173.5491477273
+      },
+      "timestamp": "2025-11-20T12:20:20.695866",
+      "train_time": 193.94632029533386,
+      "eval_time": 237.88818860054016
+    },
+    {
+      "epoch": 13,
+      "train": {
+        "loss": NaN,
+        "mrae": NaN
+      },
+      "val": {
+        "rmse": 482419.10923295456,
+        "mrae": 1040173.5491477273
+      },
+      "timestamp": "2025-11-20T12:27:37.659215",
+      "train_time": 197.80773329734802,
+      "eval_time": 239.15488457679749
+    },
+    {
+      "epoch": 14,
+      "train": {
+        "loss": NaN,
+        "mrae": NaN
+      },
+      "val": {
+        "rmse": 482419.10923295456,
+        "mrae": 1040173.5491477273
+      },
+      "timestamp": "2025-11-20T12:34:45.660263",
+      "train_time": 190.88032817840576,
+      "eval_time": 237.11913323402405
+    },
+    {
+      "epoch": 15,
+      "train": {
+        "loss": NaN,
+        "mrae": NaN
+      },
+      "val": {
+        "rmse": 482419.10923295456,
+        "mrae": 1040173.5491477273
+      },
+      "timestamp": "2025-11-20T12:41:51.297104",
+      "train_time": 194.96456003189087,
+      "eval_time": 230.6701865196228
+    },
+    {
+      "epoch": 16,
+      "train": {
+        "loss": NaN,
+        "mrae": NaN
+      },
+      "val": {
+        "rmse": 482419.10923295456,
+        "mrae": 1040173.5491477273
+      },
+      "timestamp": "2025-11-20T12:49:08.978000",
+      "train_time": 197.76286339759827,
+      "eval_time": 239.91641402244568
+    },
+    {
+      "epoch": 17,
+      "train": {
+        "loss": NaN,
+        "mrae": NaN
+      },
+      "val": {
+        "rmse": 482419.10923295456,
+        "mrae": 1040173.5491477273
+      },
+      "timestamp": "2025-11-20T12:56:22.227402",
+      "train_time": 193.1223964691162,
+      "eval_time": 240.1250021457672
+    },
+    {
+      "epoch": 18,
+      "train": {
+        "loss": NaN,
+        "mrae": NaN
+      },
+      "val": {
+        "rmse": 482419.10923295456,
+        "mrae": 1040173.5491477273
+      },
+      "timestamp": "2025-11-20T13:03:23.954058",
+      "train_time": 199.9766399860382,
+      "eval_time": 221.74801301956177
+    },
+    {
+      "epoch": 19,
+      "train": {
+        "loss": NaN,
+        "mrae": NaN
+      },
+      "val": {
+        "rmse": 482419.10923295456,
+        "mrae": 1040173.5491477273
+      },
+      "timestamp": "2025-11-20T13:10:48.086919",
+      "train_time": 199.77132868766785,
+      "eval_time": 244.3595290184021
+    },
+    {
+      "epoch": 20,
+      "train": {
+        "loss": NaN,
+        "mrae": NaN
+      },
+      "val": {
+        "rmse": 482419.10923295456,
+        "mrae": 1040173.5491477273
+      },
+      "timestamp": "2025-11-20T13:18:05.709765",
+      "train_time": 194.03863382339478,
+      "eval_time": 243.58143639564514
+    },
+    {
+      "epoch": 21,
+      "train": {
+        "loss": NaN,
+        "mrae": NaN
+      },
+      "val": {
+        "rmse": 482419.10923295456,
+        "mrae": 1040173.5491477273
+      },
+      "timestamp": "2025-11-20T13:25:19.140488",
+      "train_time": 196.29380917549133,
+      "eval_time": 237.13568353652954
+    },
+    {
+      "epoch": 22,
+      "train": {
+        "loss": NaN,
+        "mrae": NaN
+      },
+      "val": {
+        "rmse": 482419.10923295456,
+        "mrae": 1040173.5491477273
+      },
+      "timestamp": "2025-11-20T13:32:31.475214",
+      "train_time": 193.07509922981262,
+      "eval_time": 239.25746059417725
+    }
+  ]
+}

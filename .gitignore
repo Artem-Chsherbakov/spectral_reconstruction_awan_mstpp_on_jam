@@ -1,0 +1,11 @@
+# Common ignores for deliverables
+__pycache__/
+.ipynb_checkpoints/
+*.png
+*.pth
+
+# Keep CSV outputs and logs
+!*.csv
+!logs/
+!logs_reg/
+
